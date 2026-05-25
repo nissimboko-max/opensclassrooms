@@ -3,26 +3,31 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style/style.css">
+        <link rel="stylesheet" href="../style/style.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-        <script src="scripts/script.js" defer></script>
+       
+        <script type="module" src="../scripts/Main.js" defer></script>
         <title>AUTO-PRESTIGE</title>
     </head>
-<body>
+<body id="top">
     <header>
         
         <nav>
-            <img src="images/logo.png" alt="Logo">
+            <img src="../images/logo.png" alt="Logo">
             
             <ul>
                 <li><a href="#service">Service</a></li>
                 <li><a href="#a-propos">À propos</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button>Se connecter</button>
+            <div class="connect">
+                <a href="se-connecter.html">Se connecter</a>
+
+            </div>
+            
         </nav>
         <p id="usp">Exelence et Prestige</p>
     </header>
@@ -38,13 +43,13 @@
         <section id="service">
 
             <div class="location-voiture">
-                <img src="images/location-voiture.jpg" alt="Location de voiture">
+                <img src="../images/location-voiture.jpg" alt="Location de voiture">
                 <h2>Location de voiture</h2>
                 <p>Dans cette rubrique nous mettons a votre disposition des voitures de location à des prix très abordable.</p>
                 <button>louer une voiture</button>
             </div>
             <div class="Achat-voiture">
-                <img src="images/achat voiture.jpg" alt="Achat de voiture">
+                <img src="../images/achat voiture.jpg" alt="Achat de voiture">
                 <h2>Achat de voiture</h2>
                 <p>Avec nous acheter  une voiture n'a jamais été aussi simple ,selon vos goût et vos choix.</p>
 
@@ -55,7 +60,7 @@
             </div>
 
             <div class="entretien-voiture">
-                <img src="images/reparation-voiture.jpg" alt="Entretien de voiture">
+                <img src="../images/reparation-voiture.jpg" alt="Entretien de voiture">
                 <h2>Entretien de voiture</h2>
                 <p>Prennez rendez-vous pour l'entretien et reparation de votre voiture .</p>
                 <button id="apputamento">rendez-vous</button> 
@@ -63,6 +68,53 @@
             </div>
 
             
+        </section>
+
+         <section>
+             <table>
+
+                <caption class="sss">Nos voitures en vogue</caption>
+               
+
+                <tr>
+                    <th>Marque</th>
+                    <th>Modèle</th>
+                    <th>Montant</th>
+                </tr>
+
+                <tr>
+                    <td>1- Lambourghini</td>
+                    <td>Lambourghini Uris</td>
+                    <td>100.000.000 FCFA</td>
+                    
+                </tr>
+                <tr>
+                    <td>2- Rolls-Royce Motor Car</td>
+                    <td>Rolls-Royce Phantom</td>
+                    <td>70.000.000 FCFA</td>
+                    
+                </tr>
+                <tr>
+                    <td>3- BMW</td>
+                    <td>BMW X7</td>
+                    <td>20.000.000 FCFA</td>
+                    
+                </tr>
+                <tr>
+                    <td>4- Mercedes-Benz</td>
+                    <td>Mercedes-Benz S-class</td>
+                    <td>15.000.000 FCFA</td>
+                    
+
+                </tr>
+                <tr>
+                    <td>5- Audi</td>
+                    <td>Audi8</td>
+                    <td>11.000.000 FCFA</td>
+                </tr>
+
+            </table>
+
         </section>
 
         <section id="a-propos">
@@ -97,7 +149,12 @@
        
 
     </main>
-    <div class="rendez-vous">
+
+    <div class="hide rendez-vous add-rdv" id="backward">
+
+        <i class="fa-solid fa-arrow-left"></i>
+    </div>
+    <div class="rendez-vous add-rdv">
 
                     
                 <form action="">
@@ -123,16 +180,14 @@
 
                         <select name="raison" id="raison">
 
-                            <option value="entretien">entretien quotidienne</option>
-                            <option value="reparation">reparer votre voiture</option>
-                            <option value="location">louer une voiture</option>
+                            <option value="entretien quotidienne">entretien quotidienne</option>
+                            <option value="reparer votre voiture">reparer votre voiture</option>
+                            <option value="louer une voiture">louer une voiture</option>
 
                         </select>
                     </div>
 
-                    <div>
-
-                    </div>
+                   
                     
                     <div class="date">
                         <label for="date"> Quand ?</label>
@@ -146,7 +201,12 @@
                 </form>
             </div>
     <footer>
-
+        <div id="retour-Haut" class="hide">
+            <a href="#top">
+                <i class="fa-solid fa-up-long"></i> 
+            </a>
+           
+        </div>
         <p>&copy; Tout droit reservé </p>
       
         
