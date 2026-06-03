@@ -23,3 +23,12 @@ import { backward } from "./backwardRdv.js"
 
 backward()
 
+//fonction pour afficher la carte se connecter
+
+import { afficherCarteLogin} from "./login.js"
+
+afficherCarteLogin()
+
+import { recupererChamps } from "./login.js"
+
+recupererChamps()
